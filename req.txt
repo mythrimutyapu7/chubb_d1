@@ -1,1 +1,3 @@
-Min Balance: 5000
+
+Min Balance: 1000
+
